@@ -52,6 +52,8 @@ dependencies {
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.lifecycle.runtime.ktx)
 
+    implementation("androidx.lifecycle:lifecycle-viewmodel-compose:2.10.0")
+
     val acraVersion = "5.13.1"
     implementation("ch.acra:acra-http:${acraVersion}")
     implementation("ch.acra:acra-dialog:${acraVersion}")

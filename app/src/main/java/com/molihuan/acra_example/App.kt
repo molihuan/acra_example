@@ -2,6 +2,7 @@ package com.molihuan.acra_example
 
 import android.app.Application
 import android.content.Context
+import com.molihuan.acra_example.crash.CrashDialogActivity
 import org.acra.config.dialog
 import org.acra.config.httpSender
 import org.acra.data.StringFormat
@@ -30,7 +31,8 @@ class App : Application() {
                 //optional, defaults to @android:style/Theme.Dialog
                 resTheme = android.R.style.Theme_Translucent_NoTitleBar_Fullscreen
                 //allows other customization
-                reportDialogClass = org.acra.dialog.CrashReportDialog::class.java
+//                reportDialogClass = org.acra.dialog.CrashReportDialog::class.java
+                reportDialogClass = CrashDialogActivity::class.java
             }
             httpSender {
                 //required. Https recommended

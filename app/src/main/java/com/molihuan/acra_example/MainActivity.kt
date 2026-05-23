@@ -1,6 +1,7 @@
 package com.molihuan.acra_example
 
-import android.R.attr.name
+import android.content.Context
+import android.content.Intent
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
@@ -26,6 +27,12 @@ class MainActivity : ComponentActivity() {
             Acra_exampleTheme {
                 AppScreen()
             }
+        }
+    }
+
+    companion object{
+        fun go(context: Context){
+            context.startActivity(Intent(context, MainActivity::class.java))
         }
     }
 }
